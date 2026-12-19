@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum ML Iris Flower Classification</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(135deg, #172554, #312e81);
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #dbeafe;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: #93c5fd;
+            margin-bottom: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .card, .section {
+            background: #172033;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card {
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #bfdbfe;
+            margin-bottom: 10px;
+        }
+
+        .number {
+            font-size: 30px;
+            color: #4ade80;
+            font-weight: bold;
+        }
+
+        .section {
+            margin: 25px 0;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        a:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Quantum ML Iris Flower Classification</h1>
+    <p>Quantum Machine Learning-Based Iris Flower Classification</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>About the Project</h2>
+        <p>
+            This project compares a Classical Support Vector Machine (SVM)
+            with a Quantum Support Vector Classifier (QSVC) for Iris flower
+            classification using the Iris dataset.
+        </p>
+        <p>
+            The quantum model uses Qiskit and a local statevector simulator.
+            No real quantum computer is required.
+        </p>
+    </div>
+
+    <h2>Dataset Overview</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Samples</h3>
+            <div class="number">150</div>
+        </div>
+
+        <div class="card">
+            <h3>Features</h3>
+            <div class="number">4</div>
+        </div>
+
+        <div class="card">
+            <h3>Flower Classes</h3>
+            <div class="number">3</div>
+        </div>
+
+        <div class="card">
+            <h3>Training / Testing</h3>
+            <div class="number">120 / 30</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Model Performance</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Classical SVM</h3>
+                <div class="number">96.67%</div>
+                <p>Accuracy</p>
+            </div>
+
+            <div class="card">
+                <h3>Quantum QSVC</h3>
+                <div class="number">100%</div>
+                <p>Accuracy</p>
+            </div>
+        </div>
+
+        <p>Classical SVM training time: 0.003 seconds.</p>
+        <p>Quantum QSVC training time: 26.83 seconds.</p>
+    </div>
+
+    <div class="section">
+        <h2>Technologies Used</h2>
+        <p>Python | Qiskit | Scikit-learn | Streamlit | Machine Learning</p>
+    </div>
+
+    <div class="section">
+        <h2>Source Code</h2>
+        <p>Explore the complete project source code on GitHub.</p>
+        <a href="https://github.com/tejadamarla/quantum-iris-classification">
+            View GitHub Repository
+        </a>
+    </div>
+
+    <div class="section">
+        <h2>Scientific Note</h2>
+        <p>
+            These accuracy values are from a test set of 30 samples.
+            They do not establish quantum advantage. The simulated
+            quantum model takes significantly longer to train.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    Quantum ML Iris Flower Classification | Academic Project
+</footer>
+
+</body>
+</html>
