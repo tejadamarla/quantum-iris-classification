@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Secret files
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
